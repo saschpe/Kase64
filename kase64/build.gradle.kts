@@ -13,7 +13,7 @@ kotlin {
         compileSdk = 37
         minSdk = 17
         withHostTest { isIncludeAndroidResources = true }
-        testCoverage.jacocoVersion = "0.8.13"
+        testCoverage.jacocoVersion = "0.8.16"
     }
     iosArm64()
     iosSimulatorArm64()
