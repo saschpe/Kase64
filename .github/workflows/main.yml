@@ -65,7 +65,7 @@ jobs:
 
   publish:
     needs: build
-    runs-on: macos-14
+    runs-on: macos-latest
     if: github.ref == 'refs/heads/main'
     environment: Sonatype
     env:
