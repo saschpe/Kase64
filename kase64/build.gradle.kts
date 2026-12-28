@@ -40,6 +40,7 @@ kotlin {
 rootProject.plugins.withType<YarnPlugin> {
     rootProject.the<YarnRootExtension>().resolution("cross-spawn", "7.1.2")
     rootProject.the<YarnRootExtension>().resolution("brace-expansion", "2.1.8")
+    rootProject.the<YarnRootExtension>().resolution("js-yaml", "4.3.3")
 }
 
 mavenPublishing {
