@@ -1,6 +1,3 @@
-import org.jetbrains.kotlin.gradle.targets.js.yarn.YarnPlugin
-import org.jetbrains.kotlin.gradle.targets.js.yarn.YarnRootExtension
-
 plugins {
     kotlin("multiplatform")
     id("com.android.kotlin.multiplatform.library")
@@ -35,14 +32,6 @@ kotlin {
             implementation(kotlin("test"))
         }
     }
-}
-
-rootProject.plugins.withType<YarnPlugin> {
-    rootProject.the<YarnRootExtension>().resolution("cross-spawn", "7.1.2")
-    rootProject.the<YarnRootExtension>().resolution("glob", "13.0.7")
-    rootProject.the<YarnRootExtension>().resolution("js-yaml", "4.3.3")
-    rootProject.the<YarnRootExtension>().resolution("minimatch", "11.0.28")
-    rootProject.the<YarnRootExtension>().resolution("serialize-javascript", "7.1.7")
 }
 
 mavenPublishing {
